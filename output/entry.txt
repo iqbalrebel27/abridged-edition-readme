@@ -1,0 +1,1 @@
+Because the honest README would confess a mystery process running since March, a hand-edited hosts file, and an .env I guard like a family secret — 'works on my machine' is the abridged edition.
